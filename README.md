@@ -27,14 +27,4 @@ CineWave is a native Kotlin + Jetpack Compose Android video player powered by **
   - Left swipe = brightness, Right swipe = volume + preamp boost up to 200%, Horizontal swipe = seek preview with delta, Double-tap = ±10s skip, Hold = 2x speed, Lock screen, Mirror flip, Aspect ratios (`FIT`, `ZOOM`, `FILL`, `16:9`, `4:3`, `21:9`), Picture-in-Picture, A-B Repeat Loop, Sleep Timer, Playback Speed (`0.25x–4.0x`).
   - Resume playback positions, Continue Watching row, Folders view, Grid/List toggle, Search, and FFmpeg-backed thumbnails.
 
-## Build & Run
-
-```bash
-cd /home/antigravity/CineWave
-gradle testDebugUnitTest assembleDebug
-```
-
-Debug APK output: `app/build/outputs/apk/debug/app-debug.apk`.
-Open `/home/antigravity/CineWave` in Android Studio to install on a device or emulator.
-
 > **Note on Dolby / DTS**: Dolby and DTS modes inside CineWave are real-time PCM cinema DSP presets modeled for broad headphone and speaker immersion; Dolby Digital / Plus / DTS / TrueHD bitstreams decode natively through bundled FFmpeg decoders.
