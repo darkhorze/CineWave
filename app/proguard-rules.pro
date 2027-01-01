@@ -1,0 +1,5 @@
+-keep class io.github.anilbeesetti.nextlib.** { *; }
+-keep class androidx.media3.** { *; }
+-keep class com.cinewave.player.data.model.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
