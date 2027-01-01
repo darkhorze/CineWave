@@ -2,6 +2,7 @@ package com.cinewave.player.data.repository
 
 import android.content.Context
 import android.net.Uri
+import com.cinewave.player.BuildConfig
 import com.cinewave.player.data.model.OnlineSubtitleItem
 import com.cinewave.player.util.FormatUtils
 import kotlinx.coroutines.Dispatchers
@@ -78,7 +79,7 @@ sealed interface SubtitleApiResult<out T> {
 class OpenSubtitlesRepository(private val context: Context) {
 
     private val baseUrl = "https://api.opensubtitles.com/api/v1"
-    private val userAgent = "CineWavePlayer v1.0.0"
+    private val userAgent = "CineWavePlayer v${BuildConfig.VERSION_NAME}"
     private val maxSubtitleBytes = 10 * 1024 * 1024L // 10 MB safety limit
 
     private val json = Json { ignoreUnknownKeys = true }
